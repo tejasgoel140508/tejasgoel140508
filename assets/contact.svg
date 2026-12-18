@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="174" viewBox="0 0 900 174" role="img" aria-label="Terminal: contact me">
+<rect x="0.5" y="0.5" width="899" height="173" rx="10" fill="#0D1117" stroke="#30363D"/>
+<path d="M0.5 38 V11 a10.5 10.5 0 0 1 10.5 -10.5 H889 a10.5 10.5 0 0 1 10.5 10.5 V38 Z" fill="#161B22"/>
+<line x1="0.5" y1="38" x2="899.5" y2="38" stroke="#30363D"/>
+<circle cx="22" cy="19.5" r="6" fill="#FF5F56"/>
+<circle cx="42" cy="19.5" r="6" fill="#FFBD2E"/>
+<circle cx="62" cy="19.5" r="6" fill="#27C93F"/>
+<text x="450.0" y="24" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="13" fill="#8B949E">tejas@goel: ~ — zsh</text>
+<text x="28" y="75" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="558.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#3FB950">tejas@goel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$&#160;</tspan><tspan fill="#C9D1D9">echo</tspan><tspan fill="#E3B341">&#160;"Got&#160;a&#160;wild&#160;idea?&#160;Let's&#160;build&#160;it&#160;together."</tspan></text>
+<text x="28" y="99" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="369.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#F472B6" font-weight="bold">Got&#160;a&#160;wild&#160;idea?&#160;Let's&#160;build&#160;it&#160;together.</tspan></text>
+<text x="28" y="147" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="297.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#3FB950">tejas@goel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$&#160;</tspan><tspan fill="#C9D1D9">./contact.sh</tspan><tspan fill="#E3B341">&#160;--list</tspan></text>
+</svg>

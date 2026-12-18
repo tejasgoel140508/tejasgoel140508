@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222" role="img" aria-label="Terminal: availability status, open to internships, freelance and collabs">
+<rect x="0.5" y="0.5" width="899" height="221" rx="10" fill="#0D1117" stroke="#30363D"/>
+<path d="M0.5 38 V11 a10.5 10.5 0 0 1 10.5 -10.5 H889 a10.5 10.5 0 0 1 10.5 10.5 V38 Z" fill="#161B22"/>
+<line x1="0.5" y1="38" x2="899.5" y2="38" stroke="#30363D"/>
+<circle cx="22" cy="19.5" r="6" fill="#FF5F56"/>
+<circle cx="42" cy="19.5" r="6" fill="#FFBD2E"/>
+<circle cx="62" cy="19.5" r="6" fill="#27C93F"/>
+<text x="450.0" y="24" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="13" fill="#8B949E">tejas@goel: ~ — zsh</text>
+<text x="28" y="75" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="387.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#3FB950">tejas@goel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$&#160;</tspan><tspan fill="#C9D1D9">systemctl</tspan><tspan fill="#E3B341">&#160;status&#160;availability</tspan></text>
+<text x="28" y="99" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="414.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#3FB950">●&#160;</tspan><tspan fill="#C9D1D9" font-weight="bold">availability.service</tspan><tspan fill="#8B949E">&#160;-&#160;open&#160;to&#160;opportunities</tspan></text>
+<text x="28" y="123" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="531.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8B949E">&#160;&#160;&#160;&#160;&#160;Loaded:&#160;</tspan><tspan fill="#C9D1D9">loaded&#160;(/etc/tejas/availability.conf;&#160;enabled)</tspan></text>
+<text x="28" y="147" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="261.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8B949E">&#160;&#160;&#160;&#160;&#160;Active:&#160;</tspan><tspan fill="#3FB950" font-weight="bold">active&#160;(running)</tspan></text>
+<text x="28" y="171" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="396.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8B949E">&#160;&#160;&#160;&#160;&#160;&#160;&#160;Open:&#160;</tspan><tspan fill="#22D3EE">internships,&#160;freelance,&#160;collabs</tspan></text>
+<text x="28" y="195" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="288.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8B949E">&#160;&#160;&#160;&#160;&#160;Status:&#160;</tspan><tspan fill="#C9D1D9">learning&#160;&amp;&#160;building</tspan></text>
+</svg>

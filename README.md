@@ -3,163 +3,98 @@
   ║  TODO CHECKLIST (search for "TODO" / "REPO_NAME" and replace) ║
   ║  1. Portfolio URL      2. Email address                      ║
   ║  3. Repo names + live demo links for each project            ║
-  ║  4. Add the snake workflow (see snake.yml)                   ║
-  ║  5. Put terminal.svg at assets/terminal.svg in this repo     ║
+  ║  4. Snake workflow: .github/workflows/snake.yml (included)   ║
+  ║  5. Keep the assets/ folder next to this README              ║
   ╚══════════════════════════════════════════════════════════════╝
 -->
 
-<!-- ═══════════════ 1. TERMINAL WINDOW (animated) ═══════════════ -->
+<!-- ═══════════════ 1. BOOT SEQUENCE (animated) ═══════════════ -->
 <div align="center">
   <img src="assets/terminal.svg" width="100%" alt="Terminal: Tejas Goel, Creative Frontend Developer" />
 </div>
 
 <!-- ═══════════════ 2. WHOAMI ═══════════════ -->
-```console
-tejas@goel:~$ whoami
-Tejas Goel
-
-tejas@goel:~$ cat about.yml
-name:       Tejas Goel
-role:       Student & Creative Frontend Developer
-education:  B.Tech CSE (Software Product Engineering) @ Kalvium
-focus:      Interactive, cinematic, gesture-driven web apps
-currently:
-  - building:  immersive web experiences with Three.js & Canvas
-  - learning:  Python + Data Structures & Algorithms
-  - exploring: AI-powered tools & creative tech
-open_to:    [internships, freelance, collabs]
-vibe:       dark mode, neon glow, anime energy
-
-tejas@goel:~$ fortune
-"Code is the canvas. Motion is the paint."
-    I love building things that feel alive: HUDs that respond to your
-    hand, 3D worlds inspired by anime, and apps with obsessive
-    attention to detail.
-```
+<div align="center">
+  <img src="assets/about.svg" width="100%" alt="Terminal: Tejas Goel, student and creative frontend developer at Kalvium. Building immersive web experiences, learning Python and DSA, exploring AI tools. Open to internships, freelance and collabs." />
+</div>
 
 <!-- ═══════════════ 3. TECH STACK ═══════════════ -->
-```console
-tejas@goel:~$ tree ~/stack
-stack/
-├── languages/
-│   ├── html
-│   ├── css
-│   ├── javascript
-│   ├── python
-│   └── java
-├── frameworks/
-│   ├── react
-│   └── three.js
-├── browser-apis/
-│   ├── canvas
-│   ├── webgl
-│   ├── web-audio
-│   ├── mediapipe
-│   └── rest
-└── tools/
-    ├── git
-    ├── github
-    ├── vercel
-    └── vscode
-
-4 directories, 16 files
-```
+<div align="center">
+  <img src="assets/stack.svg" width="100%" alt="Terminal: stack. Languages: HTML, CSS, JavaScript, Python, Java. Frameworks: React, Three.js. Browser APIs: Canvas, WebGL, Web Audio, MediaPipe, REST. Tools: Git, GitHub, Vercel, VS Code." />
+</div>
 
 <!-- ═══════════════ 4. PROJECTS ═══════════════ -->
 <!-- TODO: replace REPO_NAME_x with real repo names and TODO-live-link-x with the live links -->
-```console
-tejas@goel:~$ ls -l ~/projects
-total 6
-drwxr-xr-x  codex-anima/             digital pet that evolves with your commits
-drwxr-xr-x  jarvis-gesture-hud/      Iron Man-style HUD, hand-gesture controlled
-drwxr-xr-x  popcorn-and-papa/        cinematic movie booking, drag-to-tear ticket
-drwxr-xr-x  anime-3d-visualizers/    Naruto / JJK / Demon Slayer particle worlds
-drwxr-xr-x  virtual-instrument/      piano, guitar & drums in the browser
-drwxr-xr-x  srmjeee-practice-portal/ mock tests with camera proctoring
-```
+<div align="center">
+  <img src="assets/projects-ls.svg" width="100%" alt="Terminal: list of six projects" />
+</div>
 
-```console
-tejas@goel:~$ cat ~/projects/codex-anima/README
-Codex Anima
-  A GitHub-connected digital pet that evolves based on your commit activity.
-  stack: JavaScript, GitHub API
-```
-&nbsp;&nbsp;&nbsp;`$` [`./open --source`](https://github.com/tejasgoel140508/REPO_NAME_1) &nbsp;·&nbsp; `$` [`./open --live`](https://TODO-live-link-1)
+<div align="center">
+  <img src="assets/project-codex-anima.svg" width="100%" alt="Codex Anima: a GitHub-connected digital pet that evolves based on your commit activity." />
+</div>
+<p>
+  <a href="https://github.com/tejasgoel140508/REPO_NAME_1"><img src="assets/btn-source.svg" height="36" alt="Source code" /></a>
+  <a href="https://TODO-live-link-1"><img src="assets/btn-live.svg" height="36" alt="Live demo" /></a>
+</p>
 
-```console
-tejas@goel:~$ cat ~/projects/jarvis-gesture-hud/README
-JARVIS Gesture HUD
-  An Iron Man-style heads-up display controlled by hand gestures,
-  with layered canvas rendering and Web Audio.
-  stack: Canvas, Web Audio
-```
-&nbsp;&nbsp;&nbsp;`$` [`./open --source`](https://github.com/tejasgoel140508/REPO_NAME_2) &nbsp;·&nbsp; `$` [`./open --live`](https://TODO-live-link-2)
+<div align="center">
+  <img src="assets/project-jarvis-gesture-hud.svg" width="100%" alt="JARVIS Gesture HUD: an Iron Man-style heads-up display controlled by hand gestures." />
+</div>
+<p>
+  <a href="https://github.com/tejasgoel140508/REPO_NAME_2"><img src="assets/btn-source.svg" height="36" alt="Source code" /></a>
+  <a href="https://TODO-live-link-2"><img src="assets/btn-live.svg" height="36" alt="Live demo" /></a>
+</p>
 
-```console
-tejas@goel:~$ cat ~/projects/popcorn-and-papa/README
-Popcorn & Papa
-  A cinematic movie booking experience with a drag-to-tear ticket interaction.
-  stack: HTML/CSS/JS, html2canvas
-```
-&nbsp;&nbsp;&nbsp;`$` [`./open --source`](https://github.com/tejasgoel140508/REPO_NAME_3) &nbsp;·&nbsp; `$` [`./open --live`](https://TODO-live-link-3)
+<div align="center">
+  <img src="assets/project-popcorn-and-papa.svg" width="100%" alt="Popcorn and Papa: a cinematic movie booking experience with a drag-to-tear ticket." />
+</div>
+<p>
+  <a href="https://github.com/tejasgoel140508/REPO_NAME_3"><img src="assets/btn-source.svg" height="36" alt="Source code" /></a>
+  <a href="https://TODO-live-link-3"><img src="assets/btn-live.svg" height="36" alt="Live demo" /></a>
+</p>
 
-```console
-tejas@goel:~$ cat ~/projects/anime-3d-visualizers/README
-Anime 3D Particle Visualizers
-  Naruto, Jujutsu Kaisen & Demon Slayer themed 3D particle worlds
-  controlled by hand tracking, with bloom post-processing.
-  stack: Three.js, MediaPipe
-```
-&nbsp;&nbsp;&nbsp;`$` [`./open --source`](https://github.com/tejasgoel140508/REPO_NAME_4) &nbsp;·&nbsp; `$` [`./open --live`](https://TODO-live-link-4)
+<div align="center">
+  <img src="assets/project-anime-3d-visualizers.svg" width="100%" alt="Anime 3D Particle Visualizers: Naruto, Jujutsu Kaisen and Demon Slayer particle worlds controlled by hand tracking." />
+</div>
+<p>
+  <a href="https://github.com/tejasgoel140508/REPO_NAME_4"><img src="assets/btn-source.svg" height="36" alt="Source code" /></a>
+  <a href="https://TODO-live-link-4"><img src="assets/btn-live.svg" height="36" alt="Live demo" /></a>
+</p>
 
-```console
-tejas@goel:~$ cat ~/projects/virtual-instrument/README
-Virtual Instrument Studio
-  Playable piano, guitar and drums in the browser,
-  with guitar tones from Karplus-Strong synthesis.
-  stack: Web Audio API, JavaScript
-```
-&nbsp;&nbsp;&nbsp;`$` [`./open --source`](https://github.com/tejasgoel140508/REPO_NAME_5) &nbsp;·&nbsp; `$` [`./open --live`](https://TODO-live-link-5)
+<div align="center">
+  <img src="assets/project-virtual-instrument.svg" width="100%" alt="Virtual Instrument Studio: playable piano, guitar and drums in the browser." />
+</div>
+<p>
+  <a href="https://github.com/tejasgoel140508/REPO_NAME_5"><img src="assets/btn-source.svg" height="36" alt="Source code" /></a>
+  <a href="https://TODO-live-link-5"><img src="assets/btn-live.svg" height="36" alt="Live demo" /></a>
+</p>
 
-```console
-tejas@goel:~$ cat ~/projects/srmjeee-practice-portal/README
-SRMJEEE Practice Portal
-  130-question mock tests with subject pools and camera-based
-  proctoring plus audio monitoring.
-  stack: JavaScript, Web Audio
-```
-&nbsp;&nbsp;&nbsp;`$` [`./open --source`](https://github.com/tejasgoel140508/REPO_NAME_6) &nbsp;·&nbsp; `$` [`./open --live`](https://TODO-live-link-6)
+<div align="center">
+  <img src="assets/project-srmjeee-practice-portal.svg" width="100%" alt="SRMJEEE Practice Portal: 130-question mock tests with camera-based proctoring." />
+</div>
+<p>
+  <a href="https://github.com/tejasgoel140508/REPO_NAME_6"><img src="assets/btn-source.svg" height="36" alt="Source code" /></a>
+  <a href="https://TODO-live-link-6"><img src="assets/btn-live.svg" height="36" alt="Live demo" /></a>
+</p>
 
 <!-- ═══════════════ 5. GITHUB TELEMETRY ═══════════════ -->
-```console
-tejas@goel:~$ gh stats --user tejasgoel140508 --live
-```
+<div align="center">
+  <img src="assets/cmd-stats.svg" width="100%" alt="Terminal command: gh stats" />
+</div>
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=tejasgoel140508&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9&ring_color=3FB950" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=tejasgoel140508&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" alt="Streak" />
-</div>
-
-<div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasgoel140508&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" alt="Top languages" />
 </div>
 
 <br/>
 
-```console
-tejas@goel:~$ git log --graph --since="1 year ago"
-```
-
+<!-- ═══════════════ 6. SNAKE ═══════════════ -->
+<!-- Needs .github/workflows/snake.yml to have run once (creates the "output" branch) -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tejasgoel140508&bg_color=0D1117&color=3FB950&line=3FB950&point=C9D1D9&area=true&area_color=3FB950&hide_border=true" width="100%" alt="Contribution graph" />
+  <img src="assets/cmd-snake.svg" width="100%" alt="Terminal command: snake eats contributions" />
 </div>
-
-<br/>
-
-<!-- Requires the snake workflow (see snake.yml) -->
-```console
-tejas@goel:~$ ./snake --eat contributions
-```
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/tejasgoel140508/tejasgoel140508/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
@@ -167,34 +102,31 @@ tejas@goel:~$ ./snake --eat contributions
 
 <br/>
 
-<!-- ═══════════════ 6. STATUS ═══════════════ -->
-```console
-tejas@goel:~$ systemctl status availability
-● availability.service - open to opportunities
-     Loaded: loaded (/etc/tejas/availability.conf; enabled)
-     Active: active (running)
-       Open: internships, freelance, collabs
-     Status: learning & building
+<!-- ═══════════════ 7. STATUS ═══════════════ -->
+<div align="center">
+  <img src="assets/status.svg" width="100%" alt="Terminal: availability service active. Open to internships, freelance and collabs. Status: learning and building." />
+</div>
 
-tejas@goel:~$ wc -l /var/log/visitors
-```
+<div align="center">
+  <img src="assets/cmd-visitors.svg" width="100%" alt="Terminal command: count visitors" />
+</div>
+
 <img src="https://komarev.com/ghpvc/?username=tejasgoel140508&label=PROFILE%20VIEWS&color=3FB950&labelColor=0D1117&style=flat-square" alt="Profile views" />
 
-<!-- ═══════════════ 7. CONNECT ═══════════════ -->
-```console
-tejas@goel:~$ echo "Got a wild idea? Let's build it together."
-Got a wild idea? Let's build it together.
+<br/><br/>
 
-tejas@goel:~$ ./contact.sh --list
-```
-&nbsp;&nbsp;&nbsp;`[1]` [`portfolio`](https://TODO-your-portfolio.vercel.app)
-&nbsp;&nbsp;·&nbsp;&nbsp;`[2]` [`linkedin`](https://www.linkedin.com/in/tejas-goel-62316b22a/)
-&nbsp;&nbsp;·&nbsp;&nbsp;`[3]` [`email`](mailto:TODO-your-email@gmail.com)
-&nbsp;&nbsp;·&nbsp;&nbsp;`[4]` [`github`](https://github.com/tejasgoel140508)
+<!-- ═══════════════ 8. CONTACT ═══════════════ -->
+<div align="center">
+  <img src="assets/contact.svg" width="100%" alt="Terminal: Got a wild idea? Let's build it together." />
+</div>
+<p>
+  <a href="https://TODO-your-portfolio.vercel.app"><img src="assets/btn-portfolio.svg" height="36" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/tejas-goel-62316b22a/"><img src="assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="mailto:TODO-your-email@gmail.com"><img src="assets/btn-email.svg" height="36" alt="Email" /></a>
+  <a href="https://github.com/tejasgoel140508"><img src="assets/btn-github.svg" height="36" alt="GitHub" /></a>
+</p>
 
-<!-- ═══════════════ 8. EXIT ═══════════════ -->
-```console
-tejas@goel:~$ exit
-logout
-Connection to github.com closed. Thanks for stopping by.
-```
+<!-- ═══════════════ 9. EXIT ═══════════════ -->
+<div align="center">
+  <img src="assets/exit.svg" width="100%" alt="Terminal: exit. Connection to github.com closed. Thanks for stopping by." />
+</div>

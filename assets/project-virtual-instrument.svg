@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="198" viewBox="0 0 900 198" role="img" aria-label="Terminal: Virtual Instrument Studio">
+<rect x="0.5" y="0.5" width="899" height="197" rx="10" fill="#0D1117" stroke="#30363D"/>
+<path d="M0.5 38 V11 a10.5 10.5 0 0 1 10.5 -10.5 H889 a10.5 10.5 0 0 1 10.5 10.5 V38 Z" fill="#161B22"/>
+<line x1="0.5" y1="38" x2="899.5" y2="38" stroke="#30363D"/>
+<circle cx="22" cy="19.5" r="6" fill="#FF5F56"/>
+<circle cx="42" cy="19.5" r="6" fill="#FFBD2E"/>
+<circle cx="62" cy="19.5" r="6" fill="#27C93F"/>
+<text x="450.0" y="24" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="13" fill="#8B949E">tejas@goel: ~/projects/virtual-instrument — zsh</text>
+<text x="28" y="75" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="486.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#3FB950">tejas@goel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$&#160;</tspan><tspan fill="#C9D1D9">cat</tspan><tspan fill="#E3B341">&#160;~/projects/virtual-instrument/README</tspan></text>
+<text x="28" y="99" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="225.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#3FB950" font-weight="bold">Virtual&#160;Instrument&#160;Studio</tspan></text>
+<text x="28" y="123" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="450.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#C9D1D9">&#160;&#160;Playable&#160;piano,&#160;guitar&#160;and&#160;drums&#160;in&#160;the&#160;browser,</tspan></text>
+<text x="28" y="147" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="450.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#C9D1D9">&#160;&#160;with&#160;guitar&#160;tones&#160;from&#160;Karplus-Strong&#160;synthesis.</tspan></text>
+<text x="28" y="171" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="306.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#8B949E">&#160;&#160;stack:&#160;</tspan><tspan fill="#22D3EE">Web&#160;Audio&#160;API,&#160;JavaScript</tspan></text>
+</svg>

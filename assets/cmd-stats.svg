@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="54" viewBox="0 0 900 54" role="img" aria-label="Terminal command: gh stats">
+<rect x="0.5" y="0.5" width="899" height="53" rx="10" fill="#0D1117" stroke="#30363D"/>
+<rect x="0" y="0" width="4" height="54" rx="2" fill="#3FB950"/>
+<text x="28" y="33" font-family="'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="15" textLength="468.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#3FB950">tejas@goel</tspan><tspan fill="#C9D1D9">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#C9D1D9">$&#160;</tspan><tspan fill="#C9D1D9">gh</tspan><tspan fill="#E3B341">&#160;stats&#160;--user&#160;tejasgoel140508&#160;--live</tspan></text>
+</svg>
